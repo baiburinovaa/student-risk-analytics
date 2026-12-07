@@ -26,7 +26,7 @@ Risk groups (from the final score of the year): **High** < 50 % · **Medium** 50
 ## Quick start
 
 ```bash
-git clone https://github.com/<your-username>/student-risk-analytics.git
+git clone https://github.com/baiburinovaa/student-risk-analytics.git
 cd student-risk-analytics
 python3 -m venv .venv
 .venv/bin/pip install -r requirements.txt

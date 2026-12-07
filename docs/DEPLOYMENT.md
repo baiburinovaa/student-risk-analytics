@@ -21,7 +21,7 @@ a few seconds.
 2. In a terminal, inside the project folder (the git history is already prepared):
 
    ```bash
-   git remote add origin https://github.com/<your-username>/student-risk-analytics.git
+   git remote add origin https://github.com/baiburinovaa/student-risk-analytics.git
    git push -u origin main
    ```
 
@@ -34,7 +34,7 @@ never by name.
 
 1. Open <https://share.streamlit.io>, sign in with GitHub and click **Create app** → **Deploy a public app from
    GitHub**.
-2. Repository: `<your-username>/student-risk-analytics`, branch: `main`,
+2. Repository: `baiburinovaa/student-risk-analytics`, branch: `main`,
    main file path: `app/streamlit_app.py`.
 3. **Advanced settings** → Python version **3.13** (the saved model was trained with scikit-learn 1.6.1 on
    Python 3.13; `requirements.txt` pins the same library versions).
